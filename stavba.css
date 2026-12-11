@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F4F4;
+    margin: 40px;
+}
+
+h1 {
+    color: #1E8449;
+    text-align: center;
+}
+
+h2 {
+    color: #1E8449;
+}
+
+.stavba {
+    background-color: white;
+    border: 2px solid #1E8449;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 700px;
+    margin: 30px auto;
+}
+.lokacija {
+    background-color: #E8F5E9;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+nav {
+    text-align: center;
+    padding: 15px;
+    background-color: #1E8449;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
